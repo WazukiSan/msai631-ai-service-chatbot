@@ -1,0 +1,35 @@
+Azure AI Service Chatbot
+Type help for capabilities or exit to quit.
+
+You: hello
+Bot: Hello. I am a traditional chatbot enhanced with Azure AI.
+
+You: help
+Bot: Here are my capabilities:
+1. greet the user
+2. explain capabilities
+3. answer chatbot/project questions
+4. provide mock weather
+5. show date and time
+6. respond to thanks
+7. analyze sentiment using Azure AI
+8. handle malformed input
+9. exit politely
+
+You: analyze I am excited that my chatbot successfully connects to Azure AI services
+Bot: Sentiment: positive
+Positive: 1.00
+Neutral: 0.00
+Negative: 0.00
+
+You: analyze I encountered setup challenges but learned a great deal during implementation
+Bot: Sentiment: positive
+Positive: 1.00
+Neutral: 0.00
+Negative: 0.00
+
+You: thank you
+Bot: You are welcome.
+
+You: exit
+Bot: Goodbye. Thank you for testing the Azure AI chatbot.
